@@ -1,4 +1,4 @@
-package com.example.productservice.model;
+package com.example.product_service.model;
 
 import lombok.Data;
 import org.springframework.data.annotation.Id;

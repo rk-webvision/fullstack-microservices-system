@@ -1,7 +1,7 @@
-package com.example.productservice.controller;
+package com.example.product_service.controller;
 
-import com.example.productservice.model.Product;
-import com.example.productservice.service.ProductService;
+import com.example.product_service.model.Product;
+import com.example.product_service.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -23,5 +23,10 @@ public class ProductController {
     @GetMapping
     public List<Product> getProducts() {
         return service.getAll();
+    }
+
+    @GetMapping("/{id}")
+    public Product getById(@PathVariable String id) {
+        return service.getById(id);
     }
 }

@@ -1,7 +1,7 @@
-package com.example.productservice.service;
+package com.example.product_service.service;
 
-import com.example.productservice.model.Product;
-import com.example.productservice.repository.ProductRepository;
+import com.example.product_service.model.Product;
+import com.example.product_service.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -20,4 +20,8 @@ public class ProductService {
     public List<Product> getAll() {
         return repo.findAll();
     }
+
+    public Product getById(String id) {
+    return repo.findById(id).orElse(null);
+}
 }
